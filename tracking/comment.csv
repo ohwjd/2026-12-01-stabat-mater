@@ -1,2 +1,2 @@
 comment_id,task_id,subtask_id,kind,page,measure_start,measure_end,author_id,timestamp,resolved,parent_id,body,fragment
-a82d1ab7,P0001,S0001,fail,8,,,297915765,2026-12-01T16:10:54.025Z,,,soprano solo?,
+a82d1ab7,P0001,S0001,fail,8,,,297915765,2026-12-01T16:10:54.025Z,true,,soprano solo?,
